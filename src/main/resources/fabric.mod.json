@@ -3,13 +3,13 @@
 	"id": "truly-invisible",
 	"version": "${version}",
 	"name": "Truly Invisible",
-	"description": "Server-side invisibility overhaul: hides effect particles, optionally anonymizes death/kill/advancement messages, and optionally makes invisible players undetectable by mobs. Vanilla clients can join without installing anything.",
+	"description": "Server-side invisibility overhaul: hides effect particles, optionally anonymizes death/kill/advancement messages, and optionally makes invisible players undetectable by mobs. Works on dedicated servers (vanilla clients can join without installing anything) and in singleplayer.",
 	"authors": [
 		"ZaKyatto"
 	],
 	"license": "MIT",
 	"icon": "assets/truly-invisible/icon.png",
-	"environment": "server",
+	"environment": "*",
 	"entrypoints": {
 		"main": [
 			"zakyatto.trulyinvisible.TrulyInvisible"
