@@ -3,6 +3,22 @@
 	"package": "zakyatto.trulyinvisible.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
+		"EntityMixin",
+		"message.PlayerAdvancementsMixin",
+		"message.ServerPlayerDeathMessageMixin",
+		"message.TamableAnimalMixin",
+		"mob.EnderDragonMixin",
+		"mob.HoglinAiMixin",
+		"mob.HurtByTargetGoalMixin",
+		"mob.MobMixin",
+		"mob.PiglinAiMixin",
+		"mob.ServerPlayerRetaliationMixin",
+		"mob.TargetingConditionsMixin",
+		"mob.WardenMixin",
+		"mob.ZombieMixin",
+		"mob.ZombifiedPiglinMixin",
+		"particle.LivingEntityAccessor",
+		"particle.ServerEntityMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
