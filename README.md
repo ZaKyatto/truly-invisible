@@ -1,9 +1,15 @@
 # Truly Invisible
 
-## Setup
+Server-side Fabric mod for Minecraft 26.3 that makes invisibility actually hide players:
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+- No effect particles visible to other players while invisible.
+- Optional anonymized (or hidden) death, kill and advancement messages.
+- Optional complete invisibility to mobs until the player attacks them.
 
-## License
+Everything is configurable, and vanilla behavior is always available through the config.
+Vanilla clients can join; nothing needs to be installed client-side.
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+## Development
+
+- Run a dev server: `./gradlew runServer`
+- Build the jar: `./gradlew build` (output in `build/libs`)

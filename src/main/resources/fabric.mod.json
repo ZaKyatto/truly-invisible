@@ -3,17 +3,13 @@
 	"id": "truly-invisible",
 	"version": "${version}",
 	"name": "Truly Invisible",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Server-side invisibility overhaul: hides effect particles, optionally anonymizes death/kill/advancement messages, and optionally makes invisible players undetectable by mobs. Vanilla clients can join without installing anything.",
 	"authors": [
-		"Me!"
+		"zakyatto"
 	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
 	"license": "CC0-1.0",
 	"icon": "assets/truly-invisible/icon.png",
-	"environment": "*",
+	"environment": "server",
 	"entrypoints": {
 		"main": [
 			"zakyatto.trulyinvisible.TrulyInvisible"
