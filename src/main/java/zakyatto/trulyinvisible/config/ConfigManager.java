@@ -36,12 +36,12 @@ public final class ConfigManager {
 		new Option(null, "hideAllEffectParticlesWhileInvisible", "true", """
 			true:  hide the particles of every effect (speed, strength, ...) while invisible.
 			false: only hide the particles of the invisibility effect itself."""),
-		new Option(null, "selfSeesParticles", "true", """
+		new Option(null, "selfSeesParticles", "false", """
 			Whether invisible players still see their own effect particles."""),
-		new Option(null, "applyToMobs", "false", """
+		new Option(null, "applyToMobs", "true", """
 			Also hide the effect particles of invisible non-player entities."""),
 
-		new Option("Messages", "messageMode", "VANILLA", """
+		new Option("Messages", "messageMode", "OBFUSCATE", """
 			How death, kill and advancement messages are shown when the player involved
 			is invisible at the moment of the event.
 			  VANILLA:   unchanged vanilla messages.
@@ -52,7 +52,7 @@ public final class ConfigManager {
 			Write the original text of every obfuscated or hidden message to the server log,
 			so operators can still see what happened."""),
 
-		new Option("Mob detection", "mobDetectionMode", "VANILLA", """
+		new Option("Mob detection", "mobDetectionMode", "HIDDEN", """
 			How mobs detect invisible players.
 			  VANILLA: vanilla rules (reduced detection range, armor increases visibility).
 			  HIDDEN:  mobs cannot detect or target invisible players at all, unless the player
