@@ -5,9 +5,9 @@
 	"name": "Truly Invisible",
 	"description": "Server-side invisibility overhaul: hides effect particles, optionally anonymizes death/kill/advancement messages, and optionally makes invisible players undetectable by mobs. Vanilla clients can join without installing anything.",
 	"authors": [
-		"zakyatto"
+		"ZaKyatto"
 	],
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/truly-invisible/icon.png",
 	"environment": "server",
 	"entrypoints": {
