@@ -3,12 +3,12 @@
 	"id": "truly-invisible",
 	"version": "${version}",
 	"name": "Truly Invisible",
-	"description": "Server-side invisibility overhaul: hides effect particles, optionally anonymizes death/kill/advancement messages, and optionally makes invisible players undetectable by mobs. Works on dedicated servers (vanilla clients can join without installing anything) and in singleplayer.",
+	"description": "Server-side invisibility overhaul: hides effect particles, optionally anonymizes death/kill/advancement messages, and optionally makes invisible players undetectable by mobs.",
 	"authors": [
 		"ZaKyatto"
 	],
 	"contact": {
-		"homepage": "https://modrinth.com/mod/easy-rods",
+		"homepage": "https://modrinth.com/mod/truly-invisible",
 		"issues": "https://discord.com/users/1113484634072813719"
 	},
 	"license": "MIT",
